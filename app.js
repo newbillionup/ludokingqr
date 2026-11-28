@@ -7,10 +7,13 @@
    2) BOT_USERNAME — botıńızdıń atı (@ belgisiz), shaqırıw siltemeleri ushın.
    ===================================================================== */
 const FIREBASE_CONFIG = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  databaseURL: "https://YOUR_PROJECT-default-rtdb.firebaseio.com",
-  projectId: "YOUR_PROJECT",
+  apiKey: "AIzaSyB1pBqKvk5tzNz-n1iJ0G85OtUM6rz1OUA",
+  authDomain: "ludokingqr.firebaseapp.com",
+  databaseURL: "https://ludokingqr-default-rtdb.firebaseio.com",
+  projectId: "ludokingqr",
+  storageBucket: "ludokingqr.firebasestorage.app",
+  messagingSenderId: "714257582134",
+  appId: "1:714257582134:web:ec56b0278d64561086b097",
 };
 const BOT_USERNAME = "";      // mısalı: "LudoKarBot"
 const APP_SHORT_NAME = "";    // BotFather /newapp qısqa atı (bolmasa bos qaldırıń)
